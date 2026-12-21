@@ -5,4 +5,12 @@
         "package_name": "io.github.ahmedpuska.povezi",
         "sha256_cert_fingerprints": ["A4:AE:50:42:16:06:F6:98:ED:3D:F2:AE:AD:19:6F:28:35:54:C7:42:52:D6:79:DD:E2:0C:96:EC:75:43:BD:29"]
       }
+    },
+{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ahmedpuska.twa",
+        "sha256_cert_fingerprints": ["AF:EA:A0:F2:83:A8:C0:24:BE:39:8D:74:9C:49:1B:AD:CD:17:0E:C2:B3:4E:A2:3D:78:B2:D7:C1:B7:E0:AD:B2"]
+      }
     }]
