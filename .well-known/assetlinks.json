@@ -10,8 +10,8 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "io.github.ahmedpuska.twa",
-        "sha256_cert_fingerprints": ["AF:EA:A0:F2:83:A8:C0:24:BE:39:8D:74:9C:49:1B:AD:CD:17:0E:C2:B3:4E:A2:3D:78:B2:D7:C1:B7:E0:AD:B2"]
+        "package_name": "ba.znanjekviz.app",
+        "sha256_cert_fingerprints": ["BA:D4:60:D6:9D:7A:A9:8A:2A:BE:CC:91:A0:CE:9D:73:33:50:05:FF:78:98:88:6D:14:00:6A:94:65:F7:CA:C4"]
       }
     },
 {
