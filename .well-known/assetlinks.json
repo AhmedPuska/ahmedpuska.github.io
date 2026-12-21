@@ -13,4 +13,12 @@
         "package_name": "io.github.ahmedpuska.twa",
         "sha256_cert_fingerprints": ["AF:EA:A0:F2:83:A8:C0:24:BE:39:8D:74:9C:49:1B:AD:CD:17:0E:C2:B3:4E:A2:3D:78:B2:D7:C1:B7:E0:AD:B2"]
       }
+    },
+{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ahmedpuska.twa",
+        "sha256_cert_fingerprints": ["33:D7:51:60:66:A6:4F:AE:07:5D:E3:6F:BD:C4:E5:EF:DF:43:E4:13:9A:51:18:14:00:BD:39:EB:20:75:32:73"]
+      }
     }]
