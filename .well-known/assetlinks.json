@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ahmedpuska.povezi",
+        "sha256_cert_fingerprints": ["A4:AE:50:42:16:06:F6:98:ED:3D:F2:AE:AD:19:6F:28:35:54:C7:42:52:D6:79:DD:E2:0C:96:EC:75:43:BD:29"]
+      }
+    }]
